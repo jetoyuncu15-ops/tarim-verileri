@@ -2,225 +2,289 @@
   {
     "borsa": "Konya Ticaret Borsası",
     "tarih": [
-      "2026-11-27",
+      "2026-11-30",
       "00:00:00"
     ],
     "ana_grup": "HUBUBAT",
     "urun_grubu": "ARPALAR",
     "urun_adi": "Arpa",
     "satis_sekli": "H.M.S.",
-    "en_dusuk_fiyat_tl": 13,
-    "ortalama_fiyat_tl": 13.9415,
-    "en_yuksek_fiyat_tl": 15.101,
-    "toplam_miktar_kg": 358780,
-    "islem_sayisi": 7
+    "en_dusuk_fiyat_tl": 11.2,
+    "ortalama_fiyat_tl": 14.0157,
+    "en_yuksek_fiyat_tl": 15.1,
+    "toplam_miktar_kg": 478584,
+    "islem_sayisi": 18
   },
   {
     "borsa": "Konya Ticaret Borsası",
     "tarih": [
-      "2026-11-27",
+      "2026-11-30",
       "00:00:00"
     ],
     "ana_grup": "HUBUBAT",
     "urun_grubu": "ARPALAR",
     "urun_adi": "Arpa",
     "satis_sekli": "H.T.S.",
-    "en_dusuk_fiyat_tl": 10.5,
-    "ortalama_fiyat_tl": 13.787,
-    "en_yuksek_fiyat_tl": 14.8441,
-    "toplam_miktar_kg": 102220,
-    "islem_sayisi": 3
+    "en_dusuk_fiyat_tl": 14.65,
+    "ortalama_fiyat_tl": 15.0578,
+    "en_yuksek_fiyat_tl": 16.5,
+    "toplam_miktar_kg": 349540,
+    "islem_sayisi": 8
   },
   {
     "borsa": "Konya Ticaret Borsası",
     "tarih": [
-      "2026-11-27",
+      "2026-11-30",
       "00:00:00"
     ],
     "ana_grup": "HUBUBAT",
     "urun_grubu": "BUĞDAYLAR",
-    "urun_adi": "Diğer Beyaz Buğday",
+    "urun_adi": "Beyaz Sert Buğday",
     "satis_sekli": "H.T.S.",
-    "en_dusuk_fiyat_tl": 17,
-    "ortalama_fiyat_tl": 17,
-    "en_yuksek_fiyat_tl": 17,
-    "toplam_miktar_kg": 145420,
+    "en_dusuk_fiyat_tl": 25,
+    "ortalama_fiyat_tl": 25,
+    "en_yuksek_fiyat_tl": 25,
+    "toplam_miktar_kg": 36240,
     "islem_sayisi": 1
   },
   {
     "borsa": "Konya Ticaret Borsası",
     "tarih": [
-      "2026-11-27",
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "BUĞDAYLAR",
+    "urun_adi": "Diğer Beyaz Buğday",
+    "satis_sekli": "H.T.S.",
+    "en_dusuk_fiyat_tl": 16.732,
+    "ortalama_fiyat_tl": 16.9679,
+    "en_yuksek_fiyat_tl": 17.2,
+    "toplam_miktar_kg": 91980,
+    "islem_sayisi": 3
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
       "00:00:00"
     ],
     "ana_grup": "HUBUBAT",
     "urun_grubu": "BUĞDAYLAR",
     "urun_adi": "Diğer Beyaz Buğday",
     "satis_sekli": "H.M.S.",
-    "en_dusuk_fiyat_tl": 16,
-    "ortalama_fiyat_tl": 16.1182,
-    "en_yuksek_fiyat_tl": 16.637,
-    "toplam_miktar_kg": 551720,
-    "islem_sayisi": 22
+    "en_dusuk_fiyat_tl": 16.667,
+    "ortalama_fiyat_tl": 16.667,
+    "en_yuksek_fiyat_tl": 16.667,
+    "toplam_miktar_kg": 2110,
+    "islem_sayisi": 1
   },
   {
     "borsa": "Konya Ticaret Borsası",
     "tarih": [
-      "2026-11-27",
+      "2026-11-30",
       "00:00:00"
     ],
     "ana_grup": "HUBUBAT",
     "urun_grubu": "BUĞDAYLAR",
     "urun_adi": "Diğer Kırmızı Buğday",
-    "satis_sekli": "H.M.S.",
-    "en_dusuk_fiyat_tl": 12.75,
-    "ortalama_fiyat_tl": 16.9615,
-    "en_yuksek_fiyat_tl": 21.201,
-    "toplam_miktar_kg": 1118200,
-    "islem_sayisi": 20
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "HUBUBAT",
-    "urun_grubu": "BUĞDAYLAR",
-    "urun_adi": "Diğer Kırmızı Buğday",
-    "satis_sekli": "H.T.S.",
-    "en_dusuk_fiyat_tl": 15,
-    "ortalama_fiyat_tl": 17.5364,
-    "en_yuksek_fiyat_tl": 19.482,
-    "toplam_miktar_kg": 1969440,
-    "islem_sayisi": 6
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "HUBUBAT",
-    "urun_grubu": "BUĞDAYLAR",
-    "urun_adi": "Kırmızı Sert Buğday",
-    "satis_sekli": "H.T.S.",
-    "en_dusuk_fiyat_tl": 18.0775,
-    "ortalama_fiyat_tl": 19.8565,
-    "en_yuksek_fiyat_tl": 21.3,
-    "toplam_miktar_kg": 1796930,
-    "islem_sayisi": 13
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "HUBUBAT",
-    "urun_grubu": "BUĞDAYLAR",
-    "urun_adi": "Kırmızı Sert Buğday",
     "satis_sekli": "H.M.S.",
     "en_dusuk_fiyat_tl": 14.75,
-    "ortalama_fiyat_tl": 19.51,
-    "en_yuksek_fiyat_tl": 21.55,
-    "toplam_miktar_kg": 132880,
-    "islem_sayisi": 9
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "BAKLİYAT",
-    "urun_grubu": "KURU FASULYE",
-    "urun_adi": "Kuru Fasulye",
-    "satis_sekli": "H.M.S.",
-    "en_dusuk_fiyat_tl": 97.83,
-    "ortalama_fiyat_tl": 97.83,
-    "en_yuksek_fiyat_tl": 97.83,
-    "toplam_miktar_kg": 13800,
-    "islem_sayisi": 1
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "HUBUBAT",
-    "urun_grubu": "BUĞDAYLAR",
-    "urun_adi": "Makarnalık Buğday",
-    "satis_sekli": "H.M.S.",
-    "en_dusuk_fiyat_tl": 17.0056,
-    "ortalama_fiyat_tl": 17.0354,
-    "en_yuksek_fiyat_tl": 17.2076,
-    "toplam_miktar_kg": 218098,
-    "islem_sayisi": 12
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "HUBUBAT",
-    "urun_grubu": "BUĞDAYLAR",
-    "urun_adi": "Makarnalık Buğday",
-    "satis_sekli": "H.T.S.",
-    "en_dusuk_fiyat_tl": 17,
-    "ortalama_fiyat_tl": 17.4701,
-    "en_yuksek_fiyat_tl": 17.75,
-    "toplam_miktar_kg": 129260,
-    "islem_sayisi": 3
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "BAKLİYAT",
-    "urun_grubu": "MERCİMEK",
-    "urun_adi": "Mercimek",
-    "satis_sekli": "H.M.S.",
-    "en_dusuk_fiyat_tl": 28,
-    "ortalama_fiyat_tl": 28,
-    "en_yuksek_fiyat_tl": 28,
-    "toplam_miktar_kg": 5000,
-    "islem_sayisi": 1
-  },
-  {
-    "borsa": "Konya Ticaret Borsası",
-    "tarih": [
-      "2026-11-27",
-      "00:00:00"
-    ],
-    "ana_grup": "HUBUBAT",
-    "urun_grubu": "MISIR",
-    "urun_adi": "Mısır",
-    "satis_sekli": "H.M.S.",
-    "en_dusuk_fiyat_tl": 13,
-    "ortalama_fiyat_tl": 13.587,
-    "en_yuksek_fiyat_tl": 14.877,
-    "toplam_miktar_kg": 1410700,
+    "ortalama_fiyat_tl": 16.6404,
+    "en_yuksek_fiyat_tl": 18,
+    "toplam_miktar_kg": 799090,
     "islem_sayisi": 25
   },
   {
     "borsa": "Konya Ticaret Borsası",
     "tarih": [
-      "2026-11-27",
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "BUĞDAYLAR",
+    "urun_adi": "Diğer Kırmızı Buğday",
+    "satis_sekli": "H.T.S.",
+    "en_dusuk_fiyat_tl": 16.8,
+    "ortalama_fiyat_tl": 20.0769,
+    "en_yuksek_fiyat_tl": 20.596,
+    "toplam_miktar_kg": 1108920,
+    "islem_sayisi": 5
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "ÇEŞİTLİ MADDELER",
+    "urun_grubu": "KİMYON",
+    "urun_adi": "Kimyon",
+    "satis_sekli": "H.M.S.",
+    "en_dusuk_fiyat_tl": 117,
+    "ortalama_fiyat_tl": 117,
+    "en_yuksek_fiyat_tl": 117,
+    "toplam_miktar_kg": 760,
+    "islem_sayisi": 1
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "BUĞDAYLAR",
+    "urun_adi": "Kırmızı Sert Buğday",
+    "satis_sekli": "H.M.S.",
+    "en_dusuk_fiyat_tl": 19,
+    "ortalama_fiyat_tl": 19.6491,
+    "en_yuksek_fiyat_tl": 21,
+    "toplam_miktar_kg": 133770,
+    "islem_sayisi": 6
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "BUĞDAYLAR",
+    "urun_adi": "Kırmızı Sert Buğday",
+    "satis_sekli": "H.T.S.",
+    "en_dusuk_fiyat_tl": 19.5,
+    "ortalama_fiyat_tl": 20.4013,
+    "en_yuksek_fiyat_tl": 21.6,
+    "toplam_miktar_kg": 883760,
+    "islem_sayisi": 9
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "BUĞDAYLAR",
+    "urun_adi": "Makarnalık Buğday",
+    "satis_sekli": "H.T.S.",
+    "en_dusuk_fiyat_tl": 16.968,
+    "ortalama_fiyat_tl": 17.5371,
+    "en_yuksek_fiyat_tl": 17.774,
+    "toplam_miktar_kg": 1380750,
+    "islem_sayisi": 7
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "BUĞDAYLAR",
+    "urun_adi": "Makarnalık Buğday",
+    "satis_sekli": "H.M.S.",
+    "en_dusuk_fiyat_tl": 15.5,
+    "ortalama_fiyat_tl": 17.527,
+    "en_yuksek_fiyat_tl": 20.2,
+    "toplam_miktar_kg": 986050,
+    "islem_sayisi": 37
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "MISIR",
+    "urun_adi": "Mısır",
+    "satis_sekli": "H.M.S.",
+    "en_dusuk_fiyat_tl": 10,
+    "ortalama_fiyat_tl": 13.4111,
+    "en_yuksek_fiyat_tl": 15.6,
+    "toplam_miktar_kg": 9822160,
+    "islem_sayisi": 148
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
       "00:00:00"
     ],
     "ana_grup": "HUBUBAT",
     "urun_grubu": "MISIR",
     "urun_adi": "Mısır",
     "satis_sekli": "H.T.S.",
-    "en_dusuk_fiyat_tl": 11.981,
-    "ortalama_fiyat_tl": 14.8122,
-    "en_yuksek_fiyat_tl": 17.25,
-    "toplam_miktar_kg": 4383280,
-    "islem_sayisi": 22
+    "en_dusuk_fiyat_tl": 11.9401,
+    "ortalama_fiyat_tl": 15.3541,
+    "en_yuksek_fiyat_tl": 16.6,
+    "toplam_miktar_kg": 9507260,
+    "islem_sayisi": 55
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "BAKLİYAT",
+    "urun_grubu": "NOHUT",
+    "urun_adi": "Nohut",
+    "satis_sekli": "H.T.S.",
+    "en_dusuk_fiyat_tl": 36.5,
+    "ortalama_fiyat_tl": 36.7256,
+    "en_yuksek_fiyat_tl": 37,
+    "toplam_miktar_kg": 28280,
+    "islem_sayisi": 2
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "BAKLİYAT",
+    "urun_grubu": "NOHUT",
+    "urun_adi": "Nohut",
+    "satis_sekli": "H.M.S.",
+    "en_dusuk_fiyat_tl": 25,
+    "ortalama_fiyat_tl": 26.767,
+    "en_yuksek_fiyat_tl": 33,
+    "toplam_miktar_kg": 19830,
+    "islem_sayisi": 2
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "DİĞER HUBUBATLAR",
+    "urun_adi": "Yulaf",
+    "satis_sekli": "H.M.S.",
+    "en_dusuk_fiyat_tl": 14.5,
+    "ortalama_fiyat_tl": 16.4373,
+    "en_yuksek_fiyat_tl": 18,
+    "toplam_miktar_kg": 117920,
+    "islem_sayisi": 6
+  },
+  {
+    "borsa": "Konya Ticaret Borsası",
+    "tarih": [
+      "2026-11-30",
+      "00:00:00"
+    ],
+    "ana_grup": "HUBUBAT",
+    "urun_grubu": "DİĞER HUBUBATLAR",
+    "urun_adi": "Yulaf",
+    "satis_sekli": "H.T.S.",
+    "en_dusuk_fiyat_tl": 15.465,
+    "ortalama_fiyat_tl": 15.465,
+    "en_yuksek_fiyat_tl": 15.465,
+    "toplam_miktar_kg": 300140,
+    "islem_sayisi": 1
   }
 ]
