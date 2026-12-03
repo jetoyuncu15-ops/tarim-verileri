@@ -1,0 +1,156 @@
+[
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Ürün Adı",
+    "en_yuksek_fiyat_tl": 0,
+    "en_dusuk_fiyat_tl": 0,
+    "miktar_kg": 0,
+    "satis_sekli": "Satış",
+    "muamele_sayisi": 0,
+    "toplam_tutar_tl": 0
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Domates",
+    "en_yuksek_fiyat_tl": 91,
+    "en_dusuk_fiyat_tl": 46.84,
+    "miktar_kg": 269.39,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 4,
+    "toplam_tutar_tl": 17344872.32
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Taze Kabak",
+    "en_yuksek_fiyat_tl": 61.12,
+    "en_dusuk_fiyat_tl": 41.54,
+    "miktar_kg": 48.261,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 3,
+    "toplam_tutar_tl": 2666834.5
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Salatalık",
+    "en_yuksek_fiyat_tl": 44.1,
+    "en_dusuk_fiyat_tl": 44.1,
+    "miktar_kg": 20,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 882000
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Süt",
+    "en_yuksek_fiyat_tl": 39.6,
+    "en_dusuk_fiyat_tl": 39.6,
+    "miktar_kg": 3.788,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 150004.08
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Nar Döküntü",
+    "en_yuksek_fiyat_tl": 10.29,
+    "en_dusuk_fiyat_tl": 10.29,
+    "miktar_kg": 180,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 1851528.7
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Damızlık Sığır",
+    "en_yuksek_fiyat_tl": 176455,
+    "en_dusuk_fiyat_tl": 176455,
+    "miktar_kg": 33,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 5823015
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Damızlık Dana",
+    "en_yuksek_fiyat_tl": 263038.37,
+    "en_dusuk_fiyat_tl": 263038.37,
+    "miktar_kg": 484,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 127310571.48
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Damızlık Kuzu",
+    "en_yuksek_fiyat_tl": 37175.82,
+    "en_dusuk_fiyat_tl": 37175.82,
+    "miktar_kg": 30,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 1115274.6
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Dana Eti",
+    "en_yuksek_fiyat_tl": 649.93,
+    "en_dusuk_fiyat_tl": 588.08,
+    "miktar_kg": 35.989,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 5,
+    "toplam_tutar_tl": 22247650.95
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Düve Eti",
+    "en_yuksek_fiyat_tl": 596.66,
+    "en_dusuk_fiyat_tl": 596.66,
+    "miktar_kg": 2.001,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 1193915
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Tosun Eti",
+    "en_yuksek_fiyat_tl": 644.28,
+    "en_dusuk_fiyat_tl": 644.28,
+    "miktar_kg": 1.236,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 796330
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Kuzu Eti",
+    "en_yuksek_fiyat_tl": 669.74,
+    "en_dusuk_fiyat_tl": 669.74,
+    "miktar_kg": 1.74,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 1165338.9
+  },
+  {
+    "borsa": "Antalya Ticaret Borsası",
+    "tarih": "2026-12-03",
+    "urun_adi": "Süs Bitkisi",
+    "en_yuksek_fiyat_tl": 42.55,
+    "en_dusuk_fiyat_tl": 42.55,
+    "miktar_kg": 10.32,
+    "satis_sekli": "HMS",
+    "muamele_sayisi": 1,
+    "toplam_tutar_tl": 439101
+  }
+]
